@@ -3,7 +3,7 @@ class Zam < Formula
   homepage "https://github.com/Zambozoo/zam"
   license "MIT"
 
-  version "0.1.25"
+  version "1.0.0"
 
   os = OS.mac? ? "darwin" : "linux"
   arch = Hardware::CPU.arm? ? "arm64" : "amd64"
@@ -11,10 +11,10 @@ class Zam < Formula
   url "https://github.com/Zambozoo/zam/releases/download/v#{version}/zam-v#{version}-#{os}-#{arch}.tar.gz"
 
   sha256 case "#{os}-#{arch}"
-  when "darwin-amd64" then "83ecbea28d45d9de950143e2f640042d055b39604fdc43068fb1236ba35eb18f"
-  when "darwin-arm64" then "47eef06ac466ad8e74fd24c12d2f4e1a7120d8e16f4dc36f410f3601579d1b49"
-  when "linux-amd64"  then "21aefe00b8897cc22bb50d23879203332a61a4411fc5f7d3cdb846f0e3a6d666"
-  when "linux-arm64"  then "006d6b32e6c958e82f34a7792dc77f8e10edb2ee5ce482ea1227b3801268e841"
+  when "darwin-amd64" then "8c44dd7f57d5c5199d5a183b9100e7a6c68b821f4521722e989b6d006b3ac3d7"
+  when "darwin-arm64" then "45deaa289c5ab1cb71a3fcd7f2ea051c4f266f72d89069fdfe432cf5a17d61c5"
+  when "linux-amd64"  then "42349ab4b502244892dd9305bc170f0503f905e6c998701fd9b6a7bd79e6481d"
+  when "linux-arm64"  then "edc50101176e94861eb365edfb95973073ef7e5d84f85db5347127af7ca68fdc"
   end
 
   depends_on "zig"
